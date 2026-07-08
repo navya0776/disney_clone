@@ -1,0 +1,1 @@
+a clone of disney+ to learn react and redux. This project is not affiliated with Disney+ in any way. It is for educational purposes only.
